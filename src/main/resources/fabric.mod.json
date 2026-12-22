@@ -39,7 +39,8 @@
     "issues": ""
   },
   "mixins": [
-    "thunderhack.mixins.json"
+    "thunderhack.mixins.json",
+    "thunderhack-optional.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.3",

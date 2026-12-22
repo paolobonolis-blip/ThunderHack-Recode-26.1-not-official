@@ -1,0 +1,31 @@
+{
+  "required": false,
+  "package": "thunder.hack.injection",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinBossBarHud",
+    "MixinCamera",
+    "MixinCapeFeatureRenderer",
+    "MixinClientPlayerInteractionManager",
+    "MixinClientWorld",
+    "MixinDrawContext",
+    "MixinEntityRenderer",
+    "MixinGameRenderer",
+    "MixinMinecraftClient",
+    "MixinMobSpawnerBlockEntityRenderer",
+    "MixinParticleManager"
+  ],
+  "mixins": [
+    "MixinAbstractHorseEntity",
+    "MixinBlock",
+    "MixinBoatEntity",
+    "MixinBoatEntityRenderer",
+    "MixinEntity",
+    "MixinPlayerEntity",
+    "MixinShulkerBoxBlock",
+    "MixinSplashOverlay"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

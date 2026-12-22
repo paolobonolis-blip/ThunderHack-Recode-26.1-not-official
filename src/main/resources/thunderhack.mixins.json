@@ -1,48 +1,19 @@
 {
+  "required": true,
+  "package": "thunder.hack.injection",
+  "compatibilityLevel": "JAVA_21",
   "client": [
     "MixinArmorFeatureRenderer",
     "MixinBackgroundRenderer",
     "MixinBlockCollisionSpliterator",
-    {
-      "target": "MixinBossBarHud",
-      "required": false
-    },
-    {
-      "target": "MixinCamera",
-      "required": false
-    },
-    {
-      "target": "MixinCapeFeatureRenderer",
-      "required": false
-    },
     "MixinChatInputSuggestor",
     "MixinClientBrandRetriever",
     "MixinClientConnection",
     "MixinClientPlayerEntity",
-    {
-      "target": "MixinClientPlayerInteractionManager",
-      "required": false
-    },
     "MixinClientPlayNetworkHandler",
-    {
-      "target": "MixinClientWorld",
-      "required": false
-    },
     "MixinCoreShader",
-    {
-      "target": "MixinDrawContext",
-      "required": false
-    },
     "MixinDynamic",
     "MixinEndCrystalEntityRenderer",
-    {
-      "target": "MixinEntityRenderer",
-      "required": false
-    },
-    {
-      "target": "MixinGameRenderer",
-      "required": false
-    },
     "MixinHandledScreen",
     "MixinHeldItemRenderer",
     "MixinInGameHud",
@@ -52,21 +23,9 @@
     "MixinKeyboardInput",
     "MixinLightmapTextureManager",
     "MixinLivingEntityRenderer",
-    {
-      "target": "MixinMinecraftClient",
-      "required": false
-    },
-    {
-      "target": "MixinMobSpawnerBlockEntityRenderer",
-      "required": false
-    },
     "MixinMouse",
     "MixinMultiplayerScreen",
     "MixinOtherClientPlayerEntity",
-    {
-      "target": "MixinParticleManager",
-      "required": false
-    },
     "MixinPlayerListEntry",
     "MixinPlayerListHud",
     "MixinScreen",
@@ -91,48 +50,16 @@
   "mixins": [
     "MixinAbstractBlock",
     "MixinAbstractBlockState",
-    {
-      "target": "MixinAbstractHorseEntity",
-      "required": false
-    },
-    {
-      "target": "MixinBlock",
-      "required": false
-    },
     "MixinBlockItem",
-    {
-      "target": "MixinBoatEntity",
-      "required": false
-    },
-    {
-      "target": "MixinBoatEntityRenderer",
-      "required": false
-    },
     "MixinCobwebBlock",
     "MixinEndCrystal",
-    {
-      "target": "MixinEntity",
-      "required": false
-    },
     "MixinEntityLiving",
     "MixinFireWorkEntity",
     "MixinFlowableFluid",
-    {
-      "target": "MixinPlayerEntity",
-      "required": false
-    },
     "MixinScoreBoard",
     "MixinScoreboardPlayerScore",
-    {
-      "target": "MixinShulkerBoxBlock",
-      "required": false
-    },
     "MixinSlimeBlock",
     "MixinSodiumBlockOcclusionCache",
-    {
-      "target": "MixinSplashOverlay",
-      "required": false
-    },
     "MixinSweetBerryBushBlock",
     "MixinTridentItem",
     "MixinWorld",
@@ -150,5 +77,8 @@
     "accesors.IPlayerPositionLookS2CPacket",
     "accesors.ISPacketEntityVelocity",
     "accesors.ISPacketPlayerPosLook"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

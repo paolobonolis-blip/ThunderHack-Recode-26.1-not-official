@@ -43,11 +43,14 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
     implementation "meteordevelopment:orbit:${project.orbit_version}"
+    include "meteordevelopment:orbit:${project.orbit_version}"
 
     compileOnly "meteordevelopment:baritone:${project.baritone_version}"
 
     implementation("io.netty:netty-handler-proxy:${project.netty_version}") { transitive = false }
+    include("io.netty:netty-handler-proxy:${project.netty_version}") { transitive = false }
     implementation("io.netty:netty-codec-socks:${project.netty_version}") { transitive = false }
+    include("io.netty:netty-codec-socks:${project.netty_version}") { transitive = false }
 }
 
 processResources {
@@ -70,11 +73,6 @@ jar {
     from("LICENSE") {
         rename { "${it}_${project.archivesBaseName}" }
     }
-    from {
-        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
-    }
-    duplicatesStrategy(DuplicatesStrategy.EXCLUDE)
-
     manifest {
         attributes(
                 'Implementation-Title': project.name,
